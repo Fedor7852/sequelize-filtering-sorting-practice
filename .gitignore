@@ -1,0 +1,20 @@
+# Зависимости восстанавливаются командой npm install
+node_modules/
+
+# Локальные файлы базы данных SQLite
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-shm
+*.sqlite-wal
+
+# Журналы и локальные настройки окружения
+*.log
+.env
+npm-debug.log*
+
+# Служебные файлы ОС и редакторов
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
